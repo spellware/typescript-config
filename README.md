@@ -16,7 +16,7 @@ npm i @nhcarrigan/typescript-config typescript
 
 ## Compatibility
 
-This package is compatible with TypeScript 5.
+This package is compatible with TypeScript 7.
 
 ## Usage
 

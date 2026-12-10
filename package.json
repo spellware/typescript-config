@@ -1,14 +1,14 @@
 {
   "name": "@nhcarrigan/typescript-config",
-  "version": "4.0.0",
+  "version": "5.0.0",
   "description": "Global config for my typescript projects",
   "main": "tsconfig.json",
   "scripts": {
     "test": "tsc --rootDir './src' --outDir './prod' && echo 'build appears valid!'"
   },
   "engines": {
-    "node": "20",
-    "pnpm": "9"
+    "node": "24",
+    "pnpm": "12"
   },
   "repository": {
     "type": "git",
@@ -24,6 +24,6 @@
   },
   "homepage": "https://codeberg.org/naomi-lgbt/typescript-config",
   "peerDependencies": {
-    "typescript": ">=5.5.2"
+    "typescript": ">=7.0.2"
   }
 }
