@@ -36,7 +36,7 @@ You may set `rootDir` and `outDir` to any directory in your project you'd like. 
 
 ## Feedback and Bugs
 
-If you have feedback or a bug report, please [log a ticket on our forum](https://support.nhcarrigan.com).
+If you have feedback or a bug report, please [open an issue on GitHub](https://github.com/spellware/typescript-config/issues) or post in the [#bug-reports](https://discord.com/channels/1354624415861833870/1557207609596059831) forum channel in our [Discord community](https://chat.spellware.dev).
 
 ## Contributing
 
@@ -54,4 +54,4 @@ Copyright held by Naomi Carrigan.
 
 ## Contact
 
-We may be contacted through our [Chat Server](http://chat.nhcarrigan.com) or via email at `contact@nhcarrigan.com`.
+We may be contacted through our [Chat Server](https://chat.spellware.dev) or via email at `contact@nhcarrigan.com`.
