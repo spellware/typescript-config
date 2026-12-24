@@ -1,7 +1,7 @@
 {
   "name": "@spellware/typescript-config",
   "version": "0.0.0",
-  "description": "Global config for my typescript projects",
+  "description": "SpellWare's shared TypeScript configuration.",
   "main": "tsconfig.json",
   "scripts": {
     "test": "tsc --rootDir './src' --outDir './prod' && echo 'build appears valid!'"
@@ -12,17 +12,18 @@
   },
   "repository": {
     "type": "git",
-    "url": "git@codeberg.org:naomi-lgbt/typescript-config.git"
+    "url": "https://github.com/spellware/typescript-config.git"
   },
   "keywords": [
-    "typescript"
+    "typescript",
+    "tsconfig"
   ],
   "author": "Naomi Carrigan",
   "license": "SEE LICENSE IN https://docs.spellware.dev/legal/license/",
   "bugs": {
-    "url": "https://codeberg.org/naomi-lgbt/typescript-config/issues"
+    "url": "https://github.com/spellware/typescript-config/issues"
   },
-  "homepage": "https://codeberg.org/naomi-lgbt/typescript-config",
+  "homepage": "https://docs.spellware.dev/projects/typescript-config/",
   "peerDependencies": {
     "typescript": ">=7.0.2"
   }
