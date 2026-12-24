@@ -1,5 +1,5 @@
 {
-  "name": "@nhcarrigan/typescript-config",
+  "name": "@spellware/typescript-config",
   "version": "0.0.0",
   "description": "Global config for my typescript projects",
   "main": "tsconfig.json",
